@@ -236,6 +236,29 @@ a:hover { text-decoration: underline; }
     text-decoration: none;
 }
 
+.consulting-cta-group {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: auto;
+    width: 100%;
+}
+
+.consulting-cta--market {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.75rem;
+    padding: 0.6rem 1rem;
+    margin-top: 0;
+}
+
+.consulting-cta-market {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    opacity: 0.65;
+}
+
 .consulting-inner--vocametrix {
     background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
 }
@@ -306,7 +329,8 @@ a:hover { text-decoration: underline; }
     font-weight: 500;
 }
 
-.timeline-content > p:last-child {
+.timeline-content > p:last-child,
+.timeline-content > p:not(.timeline-company) {
     font-size: 0.9rem;
     color: var(--text-muted);
     line-height: 1.55;
@@ -315,8 +339,14 @@ a:hover { text-decoration: underline; }
 /* ========== SKILLS ========== */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 1.25rem;
+    gap: 1rem;
+}
+
+.skill-group {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    gap: 0.5rem 1rem;
+    align-items: baseline;
 }
 
 .skill-group h4 {
@@ -331,26 +361,17 @@ a:hover { text-decoration: underline; }
 .skill-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0;
+    gap: 0.4rem;
 }
 
 .skill-tags span {
-    background: none;
+    background: var(--bg-alt);
     color: var(--text);
-    padding: 0;
-    border-radius: 0;
-    font-size: 0.85rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
     font-weight: 400;
-    border: none;
-}
-
-.skill-tags span::after {
-    content: ' · ';
-    color: var(--text-muted);
-}
-
-.skill-tags span:last-child::after {
-    content: '';
+    border: 1px solid var(--border);
 }
 
 /* ========== PORTFOLIO / PROJECTS ========== */
@@ -640,8 +661,8 @@ a:hover { text-decoration: underline; }
         text-align: center;
     }
 
-    .skills-grid {
-        grid-template-columns: 1fr 1fr;
+    .skill-group {
+        grid-template-columns: 1fr;
     }
 
     .industry-projects {
@@ -653,8 +674,6 @@ a:hover { text-decoration: underline; }
     .header-text h1 { font-size: 1.6rem; }
 
     .profile-avatar { width: 80px; height: 80px; }
-
-    .skills-grid { grid-template-columns: 1fr; }
 
     .section-heading { font-size: 1.1rem; }
 }
