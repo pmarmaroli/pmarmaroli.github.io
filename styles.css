@@ -163,6 +163,10 @@ a:hover { text-decoration: underline; }
     color: var(--text);
 }
 
+.about-text + .about-text {
+    margin-top: 0.75rem;
+}
+
 .about-text a {
     font-weight: 500;
 }
